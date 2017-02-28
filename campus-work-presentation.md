@@ -51,3 +51,29 @@
 ![包装展示](https://github.com/zywhuster/campus-works/blob/master/19.%E7%99%BD%E4%BA%91%E8%BE%B9%E5%8F%B0%E5%8E%86%E7%81%AF%E7%AE%B1%E8%AE%BE%E8%AE%A1.PNG "包装展示")
 
 ![包装展示](https://github.com/zywhuster/campus-works/blob/master/20.%E7%99%BD%E4%BA%91%E8%BE%B9%E5%B1%95%E5%8F%B0%E8%AE%BE%E8%AE%A1.PNG "包装展示")
+
+7.南街村logo设计
+
+![南街村logo设计](https://github.com/zywhuster/campus-works/blob/master/21.%E5%8D%97%E8%A1%97%E6%9D%91logo%E8%AE%BE%E8%AE%A1.PNG "南街村logo设计")
+
+![南街村logo设计](https://github.com/zywhuster/campus-works/blob/master/22.%E5%8D%97%E8%A1%97%E6%9D%91%E5%B9%BF%E5%91%8A%E7%95%8C%E9%9D%A2%E8%AE%BE%E8%AE%A1.PNG "南街村logo设计")
+
+![南街村logo设计](https://github.com/zywhuster/campus-works/blob/master/23.%E5%8D%97%E8%A1%97%E6%9D%91%E6%B5%B7%E6%8A%A5%E8%AE%BE%E8%AE%A1.PNG "南街村logo设计")
+
+![南街村logo设计](https://github.com/zywhuster/campus-works/blob/master/24.%E5%8D%97%E8%A1%97%E6%9D%91%E5%90%8D%E7%89%87%E8%AE%BE%E8%AE%A1.PNG "南街村logo设计")
+
+![南街村logo设计](https://github.com/zywhuster/campus-works/blob/master/25.%E5%8D%97%E8%A1%97%E6%9D%91%E6%B6%82%E9%B8%A6%E5%9B%BE%E6%A1%88%E8%AE%BE%E8%AE%A1.PNG "南街村logo设计")
+
+![南街村logo设计](https://github.com/zywhuster/campus-works/blob/master/26.%E5%8D%97%E8%A1%97%E6%9D%91%E6%B6%82%E9%B8%A6%E8%AE%BE%E8%AE%A1.PNG "南街村logo设计")
+
+8.果醋logo设计
+
+![果醋logo设计](https://github.com/zywhuster/campus-works/blob/master/27.%E6%9E%9C%E9%86%8Blogo%E8%AE%BE%E8%AE%A1.PNG "果醋logo设计")
+
+![果醋logo设计](https://github.com/zywhuster/campus-works/blob/master/28.%E6%9E%9C%E9%86%8B%E7%93%B6%E4%BD%93%E8%AE%BE%E8%AE%A1.PNG "果醋logo设计")
+
+![果醋logo设计](https://github.com/zywhuster/campus-works/blob/master/29.%E6%9E%9C%E9%86%8B%E5%AE%A3%E4%BC%A0%E6%9D%A1%E8%AE%BE%E8%AE%A11.PNG "果醋logo设计")
+
+![果醋logo设计](https://github.com/zywhuster/campus-works/blob/master/30.%E6%9E%9C%E9%86%8B%E5%AE%A3%E4%BC%A0%E6%9D%A1%E8%AE%BE%E8%AE%A12.PNG "果醋logo设计")
+
+![果醋logo设计](https://github.com/zywhuster/campus-works/blob/master/26.%E5%8D%97%E8%A1%97%E6%9D%91%E6%B6%82%E9%B8%A6%E8%AE%BE%E8%AE%A1.PNG "果醋logo设计")
