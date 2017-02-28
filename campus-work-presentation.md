@@ -76,4 +76,42 @@
 
 ![果醋logo设计](https://github.com/zywhuster/campus-works/blob/master/30.%E6%9E%9C%E9%86%8B%E5%AE%A3%E4%BC%A0%E6%9D%A1%E8%AE%BE%E8%AE%A12.PNG "果醋logo设计")
 
-![果醋logo设计](https://github.com/zywhuster/campus-works/blob/master/26.%E5%8D%97%E8%A1%97%E6%9D%91%E6%B6%82%E9%B8%A6%E8%AE%BE%E8%AE%A1.PNG "果醋logo设计")
+![果醋logo设计](https://github.com/zywhuster/campus-works/blob/master/31.%E6%9E%9C%E9%86%8B%E6%B5%B7%E6%8A%A5%E8%AE%BE%E8%AE%A1.PNG "果醋logo设计")
+
+![果醋logo设计](https://github.com/zywhuster/campus-works/blob/master/32.%E6%9E%9C%E9%86%8B%E5%BD%A2%E8%B1%A1%E5%8C%85%E8%A3%85%E8%AE%BE%E8%AE%A1.PNG "果醋logo设计")
+
+9.红包设计
+
+![红包设计](https://github.com/zywhuster/campus-works/blob/master/33.%E7%BA%A2%E5%8C%85%E8%AE%BE%E8%AE%A1.PNG "红包设计")
+
+![红包设计](https://github.com/zywhuster/campus-works/blob/master/34.%E7%BA%A2%E5%8C%85%E5%B1%95%E7%A4%BA%E8%AE%BE%E8%AE%A1.PNG "红包设计")
+
+10.多功能家居设计
+
+![多功能家居设计](https://github.com/zywhuster/campus-works/blob/master/35.%E5%A4%9A%E5%8A%9F%E8%83%BD%E5%AE%B6%E5%B1%85%E8%AE%BE%E8%AE%A1.PNG "多功能家居设计")
+
+![多功能家居设计](https://github.com/zywhuster/campus-works/blob/master/36.%E5%A4%9A%E5%8A%9F%E8%83%BD%E5%AE%B6%E5%B1%85%E8%AE%BE%E8%AE%A1.PNG "多功能家居设计")
+
+11.导标设计
+
+![导标设计](https://github.com/zywhuster/campus-works/blob/master/37.%E5%AF%BC%E6%A0%87%E8%AE%BE%E8%AE%A1.PNG "导标设计")
+
+![导标设计](https://github.com/zywhuster/campus-works/blob/master/38.%E5%AF%BC%E6%A0%87%E8%AE%BE%E8%AE%A1.PNG "导标设计")
+
+12.logo设计
+
+![logo设计](https://github.com/zywhuster/campus-works/blob/master/39.logo%E8%AE%BE%E8%AE%A1.PNG "logo设计")
+
+![logo设计](https://github.com/zywhuster/campus-works/blob/master/40.logo%E8%AE%BE%E8%AE%A1.PNG "logo设计")
+
+13.手绘模型
+
+![手绘模型](https://github.com/zywhuster/campus-works/blob/master/41.%E6%89%8B%E7%BB%98%E6%A8%A1%E5%9E%8B.PNG "手绘模型")
+
+![手绘模型](https://github.com/zywhuster/campus-works/blob/master/42.%E6%89%8B%E7%BB%98.PNG "手绘模型")
+
+![手绘模型](https://github.com/zywhuster/campus-works/blob/master/43.%E6%89%8B%E7%BB%98.PNG "手绘模型")
+
+![手绘模型](https://github.com/zywhuster/campus-works/blob/master/44.%E6%A8%A1%E5%9E%8B.PNG "手绘模型")
+
+![手绘模型](https://github.com/zywhuster/campus-works/blob/master/45.%E6%9C%AB%E9%A1%B5.PNG "手绘模型")
